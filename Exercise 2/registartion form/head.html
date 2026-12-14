@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>Responsive Registration<br>Form</h2>
+
+        <form>
+
+            <div class="input-group">
+                <i class="fa fa-envelope"></i>
+                <input type="email" placeholder="Email" required>
+            </div>
+
+            <div class="input-group">
+                <i class="fa fa-lock"></i>
+                <input type="password" placeholder="Password" required>
+            </div>
+
+            <div class="input-group">
+                <i class="fa fa-lock"></i>
+                <input type="password" placeholder="Re-type Password" required>
+            </div>
+
+            <div class="name-box">
+
+                <div class="input-group">
+                    <i class="fa fa-user-circle-o"></i>
+                    <input type="text" placeholder="First Name" required>
+                </div>
+
+                <div class="input-group">
+                    <i class="fa fa-user-circle-o"></i>
+                    <input type="text" placeholder="Last Name" required>
+                </div>
+
+            </div>
+
+            <div class="gender">
+                <label>
+                    <input type="radio" name="gender" value="Male">
+                    Male
+                </label>
+
+                <label>
+                    <input type="radio" name="gender" value="Female">
+                    Female
+                </label>
+            </div>
+
+            <select required>
+                <option value="">Select a country</option>
+                <option>India</option>
+                <option>USA</option>
+                <option>UK</option>
+                <option>Canada</option>
+            </select>
+
+            <div class="check">
+                <input type="checkbox" required>
+                I agree with terms and conditions
+            </div>
+
+            <div class="check">
+                <input type="checkbox">
+                I want to receive the newsletter
+            </div>
+
+            <button type="submit">Register</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

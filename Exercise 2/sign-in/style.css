@@ -1,0 +1,119 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffe0d6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #f5f7f8;
+    width: 200px;
+    padding: 10px 15px;
+    margin: 10px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 14px;
+    font-weight: normal;
+    margin: 0 0 15px;
+}
+
+.section-title {
+    font-size: 10px;
+    color: #555;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.section-title span {
+    background-color: #50c878;
+    color: white;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 12px;
+    font-size: 9px;
+}
+
+label {
+    display: block;
+    font-size: 8px;
+    color: #555;
+    margin: 10px 0 4px;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    background-color: #e8eeee;
+    padding: 6px;
+}
+
+.input-group i {
+    color: #777;
+    font-size: 12px;
+    margin-right: 6px;
+}
+
+.input-group input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 9px;
+}
+
+textarea,
+select {
+    width: 100%;
+    padding: 6px;
+    border: none;
+    background-color: #e8eeee;
+    font-size: 9px;
+    outline: none;
+}
+
+.radio-group,
+.checkbox-group {
+    font-size: 8px;
+    color: #555;
+    line-height: 13px;
+}
+
+.radio-group input,
+.checkbox-group input {
+    margin: 0 3px 0 0;
+}
+
+button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 15px;
+    background-color: #50c878;
+    color: white;
+    border: none;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #42b96a;
+}
+
+@media (max-width: 250px) {
+    .container {
+        width: 95%;
+    }
+}

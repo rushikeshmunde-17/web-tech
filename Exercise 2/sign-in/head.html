@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up Form</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>Sign Up</h2>
+
+        <form>
+
+            <div class="section-title">
+                <span>1</span>
+                Your Basic Info
+            </div>
+
+            <label>Name:</label>
+            <div class="input-group">
+                <i class="fa fa-user-circle-o" aria-hidden="true"></i>
+                <input type="text" required>
+            </div>
+
+            <label>Email:</label>
+            <div class="input-group">
+                <i class="fa fa-user-circle-o" aria-hidden="true"></i>
+                <input type="email" required>
+            </div>
+
+            <label>Password:</label>
+            <div class="input-group">
+                <i class="fa fa-user-circle-o" aria-hidden="true"></i>
+                <input type="password" required>
+            </div>
+
+            <label>Age:</label>
+
+            <div class="radio-group">
+                <input type="radio" name="age" value="under13">
+                Under 13
+                <br>
+
+                <input type="radio" name="age" value="over13">
+                Over 13
+            </div>
+
+            <div class="section-title">
+                <span>2</span>
+                Your Profile
+            </div>
+
+            <label>Bio:</label>
+            <textarea rows="3"></textarea>
+
+            <label>Job Role:</label>
+            <select>
+                <option>Front End Developer</option>
+                <option>Back End Developer</option>
+                <option>Full Stack Developer</option>
+                <option>Designer</option>
+            </select>
+
+            <label>Interests:</label>
+
+            <div class="checkbox-group">
+                <input type="checkbox"> Development
+                <br>
+                <input type="checkbox"> Design
+                <br>
+                <input type="checkbox"> Business
+            </div>
+
+            <button type="submit">Sign Up</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
